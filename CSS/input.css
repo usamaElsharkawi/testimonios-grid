@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow Semi Condensed", sans-serif;
+
+  --color-moderate-violet: hsl(263, 55%, 52%);
+  --color-very-dark-grayish-blue: hsl(217, 19%, 35%);
+  --color-very-dark-blackish-blue: hsl(219, 29%, 14%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-light-gray: hsl(0, 0%, 81%);
+  --color-light-grayish-blue: hsl(210, 46%, 95%);
+
+  --background-image-quotation: url("../images/bg-pattern-quotation.svg");
+}
+
+@layer base {
+  body {
+    background-color: var(--color-light-grayish-blue);
+    font-family: var(--font-sans);
+  }
+}
